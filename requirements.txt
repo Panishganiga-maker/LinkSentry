@@ -1,5 +1,5 @@
 ﻿streamlit==1.69.0
-opencv-python==5.1.0.95
+opencv-python-headless==5.1.0.95
 Pillow==13.0.0
 numpy==2.6.0
 joblib==1.6.0
