@@ -1,0 +1,14 @@
+﻿venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+
+.env
+.streamlit/secrets.toml
+linksentry.db
+
+data/
+
+models/*
+!models/url_model_v7.joblib
